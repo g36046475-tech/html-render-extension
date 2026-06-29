@@ -1,0 +1,7 @@
+{
+  "display_name": "HTML Render (Universal)",
+  "version": "2.0.0",
+  "js": "index.js",
+  "author": "custom",
+  "description": "Renders HTML injected by regex scripts — supports all widget tags"
+}
